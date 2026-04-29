@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      width: 390px;
+      margin: 0;
+      background: #f6f7f9;
+      color: #17202a;
+      font-family: "Microsoft YaHei", "Segoe UI", Arial, sans-serif;
+    }
+    header {
+      padding: 12px;
+      background: #fff;
+      border-bottom: 1px solid #d9e0e7;
+    }
+    h1 {
+      margin: 0 0 10px;
+      font-size: 16px;
+    }
+    .bar {
+      display: grid;
+      grid-template-columns: 1fr auto auto;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+    .bar.two {
+      grid-template-columns: 1fr 1fr;
+      margin-bottom: 0;
+    }
+    input {
+      min-height: 32px;
+      border: 1px solid #d9e0e7;
+      border-radius: 6px;
+      padding: 6px 9px;
+      outline: none;
+      font: inherit;
+    }
+    button {
+      min-height: 32px;
+      border: 0;
+      border-radius: 6px;
+      padding: 6px 10px;
+      background: #0f8b8d;
+      color: #fff;
+      font: inherit;
+      cursor: pointer;
+    }
+    button.secondary {
+      border: 1px solid #d9e0e7;
+      background: #fff;
+      color: #17202a;
+    }
+    button.danger { background: #c83737; }
+    main { padding: 12px; }
+    #count {
+      margin: 0 0 10px;
+      color: #677483;
+      font-size: 12px;
+    }
+    #list {
+      display: grid;
+      gap: 8px;
+    }
+    .item {
+      border: 1px solid #d9e0e7;
+      border-radius: 8px;
+      background: #fff;
+      padding: 10px;
+    }
+    .text {
+      max-height: 110px;
+      overflow: auto;
+      margin-bottom: 8px;
+      line-height: 1.5;
+      white-space: pre-wrap;
+      font-size: 13px;
+    }
+    .source {
+      overflow: hidden;
+      margin-bottom: 8px;
+      color: #677483;
+      font-size: 12px;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    .actions {
+      display: flex;
+      gap: 8px;
+    }
+    .empty {
+      padding: 28px 14px;
+      border: 1px dashed #d9e0e7;
+      border-radius: 8px;
+      background: #fff;
+      color: #677483;
+      text-align: center;
+      line-height: 1.6;
+    }
+    #status {
+      min-height: 18px;
+      margin-top: 8px;
+      color: #16794f;
+      font-size: 12px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>&#24050;&#20445;&#23384;&#35780;&#35770; v3.0.1</h1>
+    <div class="bar">
+      <input id="search" placeholder="&#25628;&#32034;&#35780;&#35770;">
+      <button id="exportBtn">&#23548;&#20986;</button>
+      <button id="reloadBtn" class="secondary">&#21047;&#26032;</button>
+    </div>
+    <div class="bar two">
+      <button id="testBtn">&#27979;&#35797;&#20445;&#23384;</button>
+      <button id="clearBtn" class="secondary">&#28165;&#31354;</button>
+    </div>
+    <div id="status"></div>
+  </header>
+  <main>
+    <p id="count"></p>
+    <div id="list"></div>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>

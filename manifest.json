@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "\u4e00\u952e\u4fdd\u5b58\u8bc4\u8bba",
+  "version": "3.0.1",
+  "description": "\u70b9\u7f51\u9875\u4e0a\u7684\u4fdd\u5b58\u6309\u94ae\uff0c\u628a\u8bc4\u8bba\u4fdd\u5b58\u5230\u63d2\u4ef6\u9875\u9762\u3002",
+  "permissions": [
+    "storage",
+    "clipboardWrite"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "\u4e00\u952e\u4fdd\u5b58\u8bc4\u8bba",
+    "default_popup": "popup.html"
+  }
+}
